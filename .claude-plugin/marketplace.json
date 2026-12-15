@@ -1,0 +1,87 @@
+{
+  "name": "arkisu-skills",
+  "owner": {
+    "name": "Arkisu"
+  },
+  "metadata": {
+    "description": "Concise, tested skills for Claude Code",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "app-building",
+      "description": "Build and test local desktop apps and music players",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/app-building/free-music-sources",
+        "./skills/app-building/gentle-app-testing",
+        "./skills/app-building/mac-web-ui-app",
+        "./skills/app-building/spotify-mac-remote"
+      ]
+    },
+    {
+      "name": "backend",
+      "description": "Design, query, migrate and debug backend services",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/backend/api-rate-limiting",
+        "./skills/backend/background-job-reliability",
+        "./skills/backend/curl-api-debugging",
+        "./skills/backend/http-and-app-caching",
+        "./skills/backend/retries-backoff-idempotency"
+      ]
+    },
+    {
+      "name": "cybersecurity",
+      "description": "Defensive security: secrets, TLS, headers, dependencies, hardening",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/cybersecurity/http-security-headers-audit",
+        "./skills/cybersecurity/leaked-secret-response",
+        "./skills/cybersecurity/password-and-session-security",
+        "./skills/cybersecurity/ssh-keys-and-config-hardening",
+        "./skills/cybersecurity/tls-certificate-inspection"
+      ]
+    },
+    {
+      "name": "git",
+      "description": "Git workflows for finding and fixing problems",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/git/git-bisect-find-bug"
+      ]
+    },
+    {
+      "name": "macos",
+      "description": "Mac command-line tools: scripting, search, signing, scheduling, power",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/macos/macos-defaults-settings",
+        "./skills/macos/macos-disk-images-hdiutil",
+        "./skills/macos/macos-keep-awake-power",
+        "./skills/macos/macos-launchagent-scheduler",
+        "./skills/macos/macos-osascript-automation",
+        "./skills/macos/macos-sign-and-notarize",
+        "./skills/macos/macos-spotlight-search"
+      ]
+    },
+    {
+      "name": "software-engineering",
+      "description": "Everyday engineering practice: refactoring, upgrades, releases, testing",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/software-engineering/conventional-commits-and-releases",
+        "./skills/software-engineering/dependency-upgrade-playbook",
+        "./skills/software-engineering/flaky-test-diagnosis",
+        "./skills/software-engineering/profile-before-optimizing",
+        "./skills/software-engineering/refactor-with-characterization-tests"
+      ]
+    }
+  ]
+}
