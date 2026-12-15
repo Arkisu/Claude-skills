@@ -56,6 +56,19 @@
       ]
     },
     {
+      "name": "linux",
+      "description": "Linux administration: services, logs, disks, networking, permissions (checked against docs)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/linux/journalctl-troubleshooting",
+        "./skills/linux/linux-disk-and-process-triage",
+        "./skills/linux/linux-network-port-triage",
+        "./skills/linux/linux-permissions-and-sudo",
+        "./skills/linux/systemd-service-and-timer"
+      ]
+    },
+    {
       "name": "macos",
       "description": "Mac command-line tools: scripting, search, signing, scheduling, power",
       "source": "./",
@@ -80,7 +93,21 @@
         "./skills/software-engineering/dependency-upgrade-playbook",
         "./skills/software-engineering/flaky-test-diagnosis",
         "./skills/software-engineering/profile-before-optimizing",
-        "./skills/software-engineering/refactor-with-characterization-tests"
+        "./skills/software-engineering/refactor-with-characterization-tests",
+        "./skills/software-engineering/shell-script-safety"
+      ]
+    },
+    {
+      "name": "windows",
+      "description": "Windows administration and PowerShell: scheduling, packages, event logs, networking (checked against docs)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/windows/powershell-safe-scripting",
+        "./skills/windows/windows-event-log-troubleshooting",
+        "./skills/windows/windows-network-port-triage",
+        "./skills/windows/windows-task-scheduler",
+        "./skills/windows/winget-package-management"
       ]
     }
   ]

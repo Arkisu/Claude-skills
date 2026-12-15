@@ -7,6 +7,8 @@ PURPOSE = {
     "backend": "Design, query, migrate and debug backend services",
     "cybersecurity": "Defensive security: secrets, TLS, headers, dependencies, hardening",
     "git": "Git workflows for finding and fixing problems",
+    "linux": "Linux administration: services, logs, disks, networking, permissions (checked against docs)",
+    "windows": "Windows administration and PowerShell: scheduling, packages, event logs, networking (checked against docs)",
     "macos": "Mac command-line tools: scripting, search, signing, scheduling, power",
     "software-engineering": "Everyday engineering practice: refactoring, upgrades, releases, testing",
 }

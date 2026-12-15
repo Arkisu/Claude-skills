@@ -14,6 +14,7 @@ for f in sorted(pathlib.Path(__file__).parent.glob("skills/*/*/SKILL.md")):
     if t.count("\n") > 125: errs.append("over 125 lines")
     for sec in ("## Steps", "## Gotchas", "## Verify"):
         if sec not in t and f.parent.parent.name != "app-building": errs.append("missing " + sec)
+    if f.parent.parent.name in ("linux", "windows") and not re.search(r"not run on", t): errs.append("missing not-run-on line")
     if re.search(r"/Users/(?!YOU/)|@(?!example\.com)[a-z0-9.-]+\.(com|org|net)\b", t, re.I): errs.append("private data")
     print(("FAIL " if errs else "ok   ") + f.parent.name, "; ".join(errs)); bad += bool(errs)
 sys.exit(bad > 0)
